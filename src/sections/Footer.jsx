@@ -82,16 +82,6 @@ export default function Footer() {
           ))}
         </ul>
 
-        {/* Tagline (attributed) */}
-        <figure className="max-w-xl">
-          <blockquote className="text-gray-300 italic">
-            &ldquo;Success is when preparation meets opportunity.&rdquo;
-          </blockquote>
-          <figcaption className="text-xs text-gray-500 mt-1">
-            — Seneca
-          </figcaption>
-        </figure>
-
         {/* Copyright */}
         <p className="text-xs text-gray-400">
           © {new Date().getFullYear()} Abhinav Munagala. All rights reserved.
